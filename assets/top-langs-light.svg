@@ -12,7 +12,7 @@
 <rect x="0.5" y="0.5" width="879" height="481" rx="14" fill="#f6f8fa" stroke="#d0d7de"/>
 <rect x="4.5" y="4.5" width="871" height="473" rx="10" fill="#ffffff" stroke="#d0d7de"/>
 <text x="28" y="40" font-size="13" fill="#59636e">Most used languages · by code size · 97 repos · 46 private</text>
-<text x="852" y="40" font-size="12" text-anchor="end" fill="#59636e">Updated Dec 19, 2026</text>
+<text x="852" y="40" font-size="12" text-anchor="end" fill="#59636e">Updated Dec 20, 2026</text>
 <circle cx="38" cy="68" r="22" fill="url(#halo)"/>
 <circle cx="38" cy="68" r="7" fill="#3178c6"/>
 <text x="56" y="78" font-size="30" font-weight="500" letter-spacing="-0.6" fill="#1f2328">TypeScript</text>
